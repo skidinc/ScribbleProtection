@@ -4,10 +4,20 @@ A Work-In-Progress shell script for the ChromeOS VT2 terminal that walks you thr
 
 This flips all the switches that it can flip on its own, everything else it guides you through.
 
+## Requirments
+
+- An unenrolled chromebook that natively has ChromeOS installed
+- Developer Mode enabled
+- A working internet connection (Wi-Fi or Ethernet)
+- A brain
+
 ## Quick start
 
-Open VT2 with `Ctrl + Alt + F2` (the "forward" key on the top row, not F2). Log in as `chronos`, then run:
-
+1. Login to your ChromeOS profile
+2. Open Crosh with `Ctrl + Alt + T` and type `shell`
+4. Now on the new Linux shell, open VT2 with `Ctrl + Alt + F2` (either "→" or "↻" on the top row, not actually "F2"). 
+5. Log in as `chronos`
+6. Run the below command line:
 ```bash
 curl -LO https://raw.githubusercontent.com/skidinc/ScribbleProtection/main/ScribbleProtection.sh
 sudo bash ScribbleProtection.sh
@@ -20,13 +30,6 @@ sudo bash <(curl -fsSL https://raw.githubusercontent.com/skidinc/ScribbleProtect
 ```
 
 > Don't use `curl ... | sudo bash`. The script asks you questions, and piping it into bash eats the input.
-
-## What you need
-
-- A Chromebook in developer mode
-- A working internet connection (Wi-Fi is fine in VT2)
-- Physical access to the device
-- A few minutes and a bit of patience
 
 ## Files
 
@@ -50,7 +53,7 @@ sh ScribbleProtection.posix.sh
 ## Troubleshooting
 
 **`curl: could not resolve host`**
-You're not online. Connect to Wi-Fi from the normal ChromeOS UI first, then go back to VT2.
+You're not online. Connect to Wi-Fi or Ethernet from the normal ChromeOS UI first, then go back to VT2.
 
 **`Permission denied`**
 Run it with `sudo`, and call it with `bash` instead of `./`.
@@ -63,8 +66,8 @@ Your Chromebook needs to be in developer mode, and on some models the key combo 
 
 ## Disclaimer
 
-This project isn't affiliated with Google.
+This project is NOT affiliated with Google.
 
 ## Contributing
 
-Found a bug, or a Chromebook model where it behaves differently? Open an issue and include your board name and which chip it has (Cr50 or Ti50).
+Found a bug, or a Chromebook model where it behaves differently? Open an issue and include your board name, what Chromium and platform versions you are on, what kervner you are (ex: 0x00010008 = kervner 8), and which chip it has (Cr50 or Ti50).
