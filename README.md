@@ -62,7 +62,7 @@ Run it with `sudo`, and call it with `bash` instead of `./`.
 The file has Windows line endings. Download it again straight from the raw link instead of copying it through another editor.
 
 **Nothing happens on `Ctrl + Alt + F2`**
-Your Chromebook needs to be in developer mode, and on some models the key combo is `Ctrl + Alt + Refresh`.
+Your Chromebook needs to be in developer mode, sometimes you need to enter straight from the OOBE ("Welcome to your Chromebook" screen after powerwash).
 
 ## Disclaimer
 
