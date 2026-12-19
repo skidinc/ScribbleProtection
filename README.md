@@ -2,7 +2,7 @@
 
 A shell script for the ChromeOS VT2 terminal that walks you through turning off hardware Write Protection (WP) on your Chromebook. It works on both **Cr50** and **Ti50** security chips, which is where the name comes from.
 
-You run it, it tells you what to do next, and you follow along. It doesn't flip anything on its own.
+This flips all the switches that it can flip on its own, everything else it guides you through.
 
 ## Quick start
 
