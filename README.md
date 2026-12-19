@@ -4,6 +4,9 @@ A Work-In-Progress shell script for the ChromeOS VT2 terminal that walks you thr
 
 This flips all the switches that it can flip on its own, everything else it guides you through.
 
+> [!NOTE]  
+> This project is NOT affiliated with Google.
+> 
 ## Requirments
 
 - An unenrolled chromebook that natively has ChromeOS installed
@@ -63,10 +66,6 @@ The file has Windows line endings. Download it again straight from the raw link 
 
 **Nothing happens on `Ctrl + Alt + F2`**
 Your Chromebook needs to be in developer mode, sometimes you need to enter straight from the OOBE ("Welcome to your Chromebook" screen after powerwash).
-
-## Disclaimer
-
-This project is NOT affiliated with Google.
 
 ## Contributing
 
