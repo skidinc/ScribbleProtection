@@ -61,9 +61,7 @@ The file has Windows line endings. Download it again straight from the raw link 
 **Nothing happens on `Ctrl + Alt + F2`**
 Your Chromebook needs to be in developer mode, and on some models the key combo is `Ctrl + Alt + Refresh`.
 
-## Heads up
-
-Changing write protection is a hardware-level change. Only do this on a device you own or have permission to modify. It can void your warranty, and a mistake can leave the device unbootable. Read each prompt before you continue, and back up anything you care about first.
+## Disclaimer
 
 This project isn't affiliated with Google.
 
