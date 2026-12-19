@@ -1,5 +1,5 @@
-# ScribbleProtection
-A ChromeOS VT2 utility that allows users to automatically disable Write Protection (WP) on boh Ti50 and Cr50 chromebooks.
+# Scribble Protection (SP)
+A ChromeOS VT2 utility that guides users through disabling Write Protection (WP) on boh Ti50 and Cr50 chromebooks, hence the name "Scribble Protection"
 
  - On ChromeOS, run "sudo bash ScribbleProtection.sh" in any root shell or VT2.
 
